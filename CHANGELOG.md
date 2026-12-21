@@ -2,7 +2,7 @@
 
 **Repository:** [berserk-extra-src](https://gitlab.com/berserkarch/berserk-packages/berserk-extra-src)
 
-**Generated:** 2026-12-21 19:05:18
+**Generated:** 2026-12-21 20:22:24
 
 ## December 2026
 
@@ -12,12 +12,14 @@
 
 ### 📦 Dependencies
 
+- **Updated changelog** ([0860717](https://gitlab.com/berserkarch/berserk-packages/berserk-extra-src/-/commit/086071713c50386622510fbdbce43d10c0d738df)) - *Gaurav Raj* `2026-12-21 19:05` *(1 files, +3/-1)*
 - **Updated changelog** ([58ff716](https://gitlab.com/berserkarch/berserk-packages/berserk-extra-src/-/commit/58ff716621725da4058dcb805e681a7a0573fdf8)) - *Gaurav Raj* `2026-12-21 15:02` *(1 files, +3/-1)*
 - **Updated changelog** ([931d6e0](https://gitlab.com/berserkarch/berserk-packages/berserk-extra-src/-/commit/931d6e0101518a3ae5e0c2719551b2565e002ac0)) - *Gaurav Raj* `2026-12-21 12:29` *(1 files, +94/-87)*
 - **Updated changelog** ([dac37ad](https://gitlab.com/berserkarch/berserk-packages/berserk-extra-src/-/commit/dac37adb3a390e7013c9ee4ab0b7affdad9a9492)) - *Gaurav Raj* `2026-12-18 18:14` *(1 files, +94/-3)*
 
 ### 🔧 Other Changes
 
+- **Drop berserk-btweak (replaced by berserk fix in berserk 0.2.7)** ([f1e56d5](https://gitlab.com/berserkarch/berserk-packages/berserk-extra-src/-/commit/f1e56d535d7ed26b8e97f66d5b53acb5f766ae35)) - *Gaurav Raj* `2026-12-21 20:17` *(2 files, +0/-24)*
 - **Drop berserk-tpm-tmux and berserk-lazyvim** ([4ade4bb](https://gitlab.com/berserkarch/berserk-packages/berserk-extra-src/-/commit/4ade4bb96ae58a268270e0ba39073ff39d373ba1)) - *Gaurav Raj* `2026-12-21 19:05` *(9 files, +0/-177)*
 - **Drop berserk-polybar: nothing uses it since XFCE moved to Berserker** ([34de6ab](https://gitlab.com/berserkarch/berserk-packages/berserk-extra-src/-/commit/34de6ab2972a4b603b768c5ecc62d2b362960820)) - *Gaurav Raj* `2026-12-21 14:59` *(5 files, +0/-250)*
 - **Removed berserk-dev-tools and updrive** ([c355be4](https://gitlab.com/berserkarch/berserk-packages/berserk-extra-src/-/commit/c355be491ab832f2ffe67700ebea4eb2dfc0d455)) - *Gaurav Raj* `2026-12-18 18:14` *(6 files, +0/-351)*
