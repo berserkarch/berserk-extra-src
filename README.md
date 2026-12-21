@@ -7,8 +7,8 @@ Get keys on the system
 ```bash
 sudo pacman-key --init
 sudo pacman-key --populate
-sudo pacman-key --recv-keys B024DCEFADEF4328B5E3A848E7E0F2B78484DACF
-sudo pacman-key --lsign-key B024DCEFADEF4328B5E3A848E7E0F2B78484DACF
+sudo pacman-key --recv-keys E5B40954BD3C98D9BB0F70C805DB3DDFA247469A
+sudo pacman-key --lsign-key E5B40954BD3C98D9BB0F70C805DB3DDFA247469A
 sudo pacman -Syy --noconfirm
 ```
 
