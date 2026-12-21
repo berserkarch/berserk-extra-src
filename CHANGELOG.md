@@ -2,7 +2,7 @@
 
 **Repository:** [berserk-extra-src](https://gitlab.com/berserkarch/berserk-packages/berserk-extra-src)
 
-**Generated:** 2026-12-21 12:25:16
+**Generated:** 2026-12-21 15:02:48
 
 ## December 2026
 
@@ -12,10 +12,12 @@
 
 ### 📦 Dependencies
 
+- **Updated changelog** ([931d6e0](https://gitlab.com/berserkarch/berserk-packages/berserk-extra-src/-/commit/931d6e0101518a3ae5e0c2719551b2565e002ac0)) - *Gaurav Raj* `2026-12-21 12:29` *(1 files, +94/-87)*
 - **Updated changelog** ([dac37ad](https://gitlab.com/berserkarch/berserk-packages/berserk-extra-src/-/commit/dac37adb3a390e7013c9ee4ab0b7affdad9a9492)) - *Gaurav Raj* `2026-12-18 18:14` *(1 files, +94/-3)*
 
 ### 🔧 Other Changes
 
+- **Drop berserk-polybar: nothing uses it since XFCE moved to Berserker** ([34de6ab](https://gitlab.com/berserkarch/berserk-packages/berserk-extra-src/-/commit/34de6ab2972a4b603b768c5ecc62d2b362960820)) - *Gaurav Raj* `2026-12-21 14:59` *(5 files, +0/-250)*
 - **Removed berserk-dev-tools and updrive** ([c355be4](https://gitlab.com/berserkarch/berserk-packages/berserk-extra-src/-/commit/c355be491ab832f2ffe67700ebea4eb2dfc0d455)) - *Gaurav Raj* `2026-12-18 18:14` *(6 files, +0/-351)*
 
 ## July 2026
